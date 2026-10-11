@@ -3,7 +3,7 @@
 My coursework, labs, and projects from the [IBM Deep Learning with PyTorch, Keras and TensorFlow Professional Certificate](https://www.coursera.org/professional-certificates/ibm-deep-learning-with-pytorch-keras-tensorflow) on Coursera.
 
 > **Status:** In progress`
-> **Certificate:** [[Add your Coursera certificate link here](https://www.coursera.org/account/accomplishments/records/Y4M2JW0Z2DZ1)]
+> **Certificate:** (https://www.coursera.org/account/accomplishments/records/Y4M2JW0Z2DZ1)
 
 ---
 
@@ -63,16 +63,12 @@ My goal is to complete the full **[IBM AI Engineering Professional Certificate](
 ### 🔹 AI Capstone: Image Classification
 **Goal:** Build a complete deep learning pipeline to classify images, including geospatial land classification.
 **Approach:** Data loading, augmentation, CNNs and vision transformers in Keras and PyTorch, and model validation and evaluation.
-**Result:** [Best model and accuracy/score]
-**Links:** [Notebook](./05-capstone) · [Report/Slides](#)
 
 ### 🔹 PyTorch Regression Models
 Linear and logistic regression trained with gradient descent, mini-batch optimization, and cross-entropy loss.
-**Links:** [Notebook](./03-neural-networks-and-pytorch)
 
 ### 🔹 Custom Keras Models
 Custom layers and models in Keras integrated with TensorFlow 2.x, plus advanced CNNs and transformers for sequential data.
-**Links:** [Notebook](./02-keras-and-tensorflow)
 
 ## Repository Structure
 
@@ -121,5 +117,5 @@ Course content and datasets are provided by [IBM](https://www.coursera.org/partn
 
 ## Contact
 
-**[Your Name]**
-[LinkedIn](https://linkedin.com/in/your-profile) · [Email](mailto:you@example.com) · [Portfolio](#)
+**Lahcen AMROUNE**
+[LinkedIn](www.linkedin.com/in/lahcen-mokhtar-amroune) · [Email](mailto:amrounelahce91@gmail.com) 
